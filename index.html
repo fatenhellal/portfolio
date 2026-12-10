@@ -1,25 +1,66 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Faten Hellal | Portfolio</title>
+<title>Faten Hellal | AI, Embedded and Web</title>
+<meta name="description" content="Portfolio of Faten Hellal: AI, embedded systems and web development.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:system-ui,sans-serif;line-height:1.6;background:#f7f8fa;color:#1c2430}
-main{max-width:760px;margin:auto;padding:32px 16px}
-h1{font-size:2.4rem;margin:0}h2{margin-top:40px;border-bottom:3px solid #0f766e;padding-bottom:4px}h3{margin:0;font-size:1.05rem}
-a{color:#0f766e}article{background:#fff;border:1px solid #e2e6ec;border-radius:10px;padding:16px;margin:12px 0}
-article p{margin:6px 0 0}.when{color:#667085;font-size:.9rem}
-.tags span{display:inline-block;background:#e6f4f1;border-radius:6px;padding:0 8px;margin:0 6px 6px 0;font-size:.85rem}
-</style></head><body><main>
-<header><h1>Faten Hellal</h1><p>Electronics and communication systems engineering, ENET'Com. I work on AI, embedded systems and web development.</p>
-<p><a href="mailto:faten_hellal@hotmail.com">faten_hellal@hotmail.com</a> · Bizerte, Tunisia</p></header>
-<h2>Websites</h2><article><h3><a href='https://eggel-creation-et-design-sa.ch/'>Eggel Création &amp; Design SA</a></h3><p>Website for a landscaping company in Switzerland, with service pages and quote requests.</p><p class="tags"><span>WordPress</span><span>Elementor</span></p></article><article><h3><a href='https://bioforce-solution.fr/'>Bioforce Solution</a></h3><p>Online shop for a French business, with product catalogue, customer accounts and cart.</p><p class="tags"><span>PrestaShop</span><span>E-commerce</span></p></article>
-<h2>Projects</h2><article><h3>Boat image classification</h3><p>Internship project: collected and preprocessed boat images, then built, trained and evaluated a CNN model.</p><p class="tags"><span>Python</span><span>CNN</span><span>Data science</span></p></article><article><h3>Face recognition</h3><p>Academic computer vision project.</p><p class="tags"><span>TensorFlow</span><span>OpenCV</span><span>dlib</span></p></article><article><h3>Heart monitoring system</h3><p>Medical electronics project that uses an ECG sensor to analyse the heart's electrical activity.</p><p class="tags"><span>ESP32</span><span>Arduino IDE</span><span>ECG</span></p></article><article><h3>Delivery robot</h3><p>End-of-year project: design of a delivery robot.</p><p class="tags"><span>Python</span><span>Raspberry Pi 3</span></p></article><article><h3>Article-sharing forum</h3><p>Interactive, responsive forum with likes, dislikes and comments.</p><p class="tags"><span>Nuxt 3</span><span>Tailwind CSS</span><span>Prisma</span><span>Supabase</span></p></article>
-<h2>Experience</h2><article><h3>WordPress Developer, freelance, Agence tous risques</h3><p class='when'>Dec 2024 to present</p><p>Website for an administrative assistant to make client communication easier, using Divi, Rank Math SEO and Otomatic.</p></article><article><h3>WordPress Developer, freelance, startup</h3><p class='when'>Jun 2024 to Aug 2024</p><p>Complete WordPress website with Elementor theme customisation and plugin integration.</p></article><article><h3>Full Stack Developer intern, CYBERAX LLC</h3><p class='when'>Mar 2023 to Aug 2023</p><p>E-commerce features (catalogue, users, cart, payment, delivery, admin dashboard) with Angular, Spring Boot, MySQL/PostgreSQL, Git and Figma.</p></article><article><h3>Data Science intern, Tunisian Smart Technologie</h3><p class='when'>Jun 2022 to Jul 2022</p><p>Boat image preprocessing and CNN model training and evaluation.</p></article>
-<h2>Skills</h2>
-<p><b>Programming:</b> Python, TypeScript, Java, PHP</p>
-<p><b>AI:</b> TensorFlow, scikit-learn, OpenCV</p>
-<p><b>Web:</b> Nuxt 3, Angular, Spring Boot, Supabase, Prisma, WordPress, PrestaShop</p>
-<p><b>Tools:</b> Git, Docker, Figma</p>
+:root{--board:#07211c;--chip:#0d1512;--copper:#e0955a;--silk:#eef5ef;--dim:#9db8ac;--signal:#5cffb1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--silk);font:16px/1.65 "Space Grotesk",system-ui,sans-serif;background:var(--board) radial-gradient(circle,#e0955a2e 1.5px,transparent 2px) 0 0/28px 28px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}.mono,.ref,nav,.tags,button{font-family:"JetBrains Mono",monospace}
+a{color:var(--signal)}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:18px 0;font-size:.85rem}nav a{color:var(--dim);text-decoration:none}nav a:hover{color:var(--signal)}
+header{padding:48px 0 20px}
+h1{font-size:clamp(3rem,11vw,7rem);line-height:.95;margin:0;letter-spacing:-.03em}h1 em{font-style:normal;color:var(--copper)}
+.lead{max-width:560px;font-size:1.15rem;color:var(--dim)}
+.btn{display:inline-block;padding:11px 22px;border:2px solid var(--copper);border-radius:4px;color:var(--silk);text-decoration:none;margin:0 10px 10px 0;font-weight:500}
+.btn.main{background:var(--copper);color:var(--chip)}.btn:hover{box-shadow:0 0 18px #e0955a88}
+.scope{width:100%;height:130px;display:block;margin-top:24px}
+.scope path{fill:none;stroke:var(--signal);stroke-width:2.5;stroke-dasharray:500 1700;animation:run 4s linear infinite;filter:drop-shadow(0 0 5px var(--signal))}
+.scope path.base{stroke-dasharray:none;animation:none;opacity:.18;filter:none}
+@keyframes run{to{stroke-dashoffset:-2200}}
+h2{font-size:2rem;margin:72px 0 22px;display:flex;align-items:center;gap:16px}
+h2::after{content:"";height:2px;flex:1;background:var(--copper);opacity:.5}
+button{background:none;border:1px solid #e0955a66;color:var(--dim);padding:7px 16px;border-radius:99px;margin:0 8px 8px 0;cursor:pointer}
+button[aria-pressed=true]{background:var(--signal);border-color:var(--signal);color:var(--chip);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:30px;margin-top:20px}
+.chip{position:relative;background:var(--chip);border:1px solid #ffffff1c;border-radius:6px;padding:22px;transition:transform .2s,box-shadow .2s}
+.chip::before,.chip::after{content:"";position:absolute;top:18px;bottom:18px;width:9px;background:repeating-linear-gradient(var(--copper) 0 6px,transparent 6px 18px)}
+.chip::before{left:-10px}.chip::after{right:-10px}
+.chip:hover{transform:translateY(-5px);box-shadow:0 10px 30px #000a,0 0 0 1px var(--signal)}
+.chip[hidden]{display:none}.ref{color:var(--copper);font-size:.75rem}
+h3{margin:4px 0 8px;font-size:1.15rem}p{margin:8px 0}.chip p{color:var(--dim)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:12px 0;font-size:.74rem}.tags li{border:1px solid #5cffb155;border-radius:3px;padding:2px 8px}
+.visit{font-weight:500}
+.trace{list-style:none;margin:0 0 0 8px;padding:0;border-left:2px solid var(--copper)}
+.trace li{position:relative;padding:0 0 30px 30px}
+.trace li::before{content:"";position:absolute;left:-10px;top:5px;width:10px;height:10px;border:4px solid var(--copper);border-radius:50%;background:var(--board)}
+.trace .mono{color:var(--signal);font-size:.8rem}.trace p{color:var(--dim);max-width:640px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+footer{margin-top:70px;padding:48px 0;border-top:2px solid var(--copper);text-align:center}
+@media(prefers-reduced-motion:reduce){.scope path{animation:none;stroke-dasharray:none}html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<nav class="mono"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Faten<br><em>Hellal</em></h1>
+<p class="lead">From sensor to screen: I work on AI, embedded systems and web development. Electronics and communication systems engineering, ENET'Com.</p>
+<a class="btn main" href="#projects">See my projects</a><a class="btn" href="mailto:faten_hellal@hotmail.com">Contact me</a>
+<svg class="scope" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"><path class="base" d="M0 70 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54"/><path d="M0 70 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54 h60 q10 -14 20 0 h12 l6 8 l10 -62 l10 84 l8 -30 h18 q16 -26 32 0 h54"/></svg>
+</header>
+<h2 id="projects">Projects</h2>
+<div role="group" aria-label="Filter projects"><button data-f="all" aria-pressed="true">All</button><button data-f="ai" aria-pressed="false">AI</button><button data-f="hw" aria-pressed="false">Embedded</button><button data-f="web" aria-pressed="false">Web</button></div>
+<div class="grid"><article class="chip" data-c="ai"><span class="ref">U1</span><h3>Boat image classification</h3><p>Internship project: collected and preprocessed boat images, then built, trained and evaluated a CNN model.</p><ul class="tags"><li>Python</li><li>CNN</li><li>Data science</li></ul></article><article class="chip" data-c="ai"><span class="ref">U2</span><h3>Face recognition</h3><p>Academic computer vision project.</p><ul class="tags"><li>TensorFlow</li><li>OpenCV</li><li>dlib</li></ul></article><article class="chip" data-c="hw"><span class="ref">U3</span><h3>Heart monitoring system</h3><p>Medical electronics project that uses an ECG sensor to analyse the heart&#x27;s electrical activity.</p><ul class="tags"><li>ESP32</li><li>Arduino IDE</li><li>ECG</li></ul></article><article class="chip" data-c="hw"><span class="ref">U4</span><h3>Delivery robot</h3><p>End-of-year project: design of a delivery robot.</p><ul class="tags"><li>Python</li><li>Raspberry Pi 3</li></ul></article><article class="chip" data-c="web"><span class="ref">U5</span><h3>Eggel Création &amp; Design SA</h3><p>Website for a landscaping company in Switzerland, with service pages and quote requests.</p><ul class="tags"><li>WordPress</li><li>Elementor</li></ul><a class=visit href=https://eggel-creation-et-design-sa.ch/>Visit the site →</a></article><article class="chip" data-c="web"><span class="ref">U6</span><h3>Bioforce Solution</h3><p>Online shop for a French business, with product catalogue, customer accounts and cart.</p><ul class="tags"><li>PrestaShop</li><li>E-commerce</li></ul><a class=visit href=https://bioforce-solution.fr/>Visit the site →</a></article><article class="chip" data-c="web"><span class="ref">U7</span><h3>Article-sharing forum</h3><p>Interactive, responsive forum with likes, dislikes and comments.</p><ul class="tags"><li>Nuxt 3</li><li>Tailwind CSS</li><li>Prisma</li><li>Supabase</li></ul></article></div>
+<h2 id="experience">Experience</h2><ol class="trace"><li><span class="mono">Dec 2024 – present</span><h3>WordPress Developer</h3><b>Freelance, Agence tous risques</b><p>Website for an administrative assistant to make client communication easier, using Divi, Rank Math SEO and Otomatic.</p></li><li><span class="mono">Jun – Aug 2024</span><h3>WordPress Developer</h3><b>Freelance, startup</b><p>Complete WordPress website with Elementor theme customisation and plugin integration.</p></li><li><span class="mono">Mar – Aug 2023</span><h3>Full Stack Developer intern</h3><b>CYBERAX LLC</b><p>E-commerce features (catalogue, users, cart, payment, delivery, admin dashboard) with Angular, Spring Boot, MySQL/PostgreSQL, Git and Figma.</p></li><li><span class="mono">Jun – Jul 2022</span><h3>Data Science intern</h3><b>Tunisian Smart Technologie</b><p>Boat image preprocessing and CNN model training and evaluation.</p></li></ol>
+<h2 id="skills">Skills</h2><div class="skills"><div><h3>Programming</h3><ul class="tags"><li>Python</li><li>TypeScript</li><li>Java</li><li>PHP</li></ul></div><div><h3>AI</h3><ul class="tags"><li>TensorFlow</li><li>scikit-learn</li><li>OpenCV</li></ul></div><div><h3>Web</h3><ul class="tags"><li>Nuxt 3</li><li>Angular</li><li>Spring Boot</li><li>Supabase</li><li>Prisma</li><li>WordPress</li><li>PrestaShop</li></ul></div><div><h3>Tools</h3><ul class="tags"><li>Git</li><li>Docker</li><li>Figma</li></ul></div></div>
 <h2>Education</h2>
-<p>Engineering studies in Electronic Systems and Communication, ENET'Com, 2020 to 2023<br>Preparatory diploma (MP), IPEIB, 2018 to 2020</p>
-<p><b>Languages:</b> French (intermediate), English (intermediate)</p>
-</main></body></html>
+<p><b>ENET'Com</b>, engineering studies in Electronic Systems and Communication, 2020 – 2023<br><b>IPEIB</b>, preparatory diploma (MP), 2018 – 2020</p>
+<p>Languages: French (intermediate), English (intermediate)</p>
+<footer id="contact"><h3>Let's build something together</h3><a class="btn main" href="mailto:faten_hellal@hotmail.com">faten_hellal@hotmail.com</a><a class="btn" href="https://github.com/fatenhellal">GitHub</a><p class="mono">Bizerte, Tunisia</p></footer>
+</div>
+<script>
+document.querySelectorAll("button[data-f]").forEach(b=>b.onclick=()=>{
+document.querySelectorAll("button[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));
+document.querySelectorAll(".chip").forEach(c=>c.hidden=b.dataset.f!="all"&&c.dataset.c!=b.dataset.f);
+});
+</script>
+</body></html>
